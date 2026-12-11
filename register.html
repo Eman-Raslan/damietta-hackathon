@@ -1,118 +1,27 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>التسجيل في الهاكاثون</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="top"><div class="wrap">
-<a href="index.html" aria-label="الرئيسية"><img src="assets/iti-logo.png" alt="معهد تكنولوجيا المعلومات ITI"></a>
-<nav class="nav" aria-label="صفحات الموقع">
-<a href="index.html">الرئيسية</a>
-<a href="details.html">تفاصيل المسابقة</a>
-<a href="prizes.html">المواعيد والجوائز</a>
-<a class="cta" href="register.html" aria-current="page">سجّل دلوقتي</a>
-</nav>
-</div></header>
-<main>
-<div class="wrap page reg">
-<div class="titlebar"><h1>التسجيل في الهاكاثون</h1><p class="lead">22 و23 يناير 2027 · كريتيفا دمياط، رأس البر</p></div>
-<ol class="steps" id="steps" aria-label="خطوات التسجيل">
-<li class="on"><i>1</i>طريقة المشاركة</li><li><i>2</i>البيانات</li><li><i>3</i>المحور</li>
-</ol>
-<form class="card" id="s1" novalidate>
-<fieldset><legend>هتشارك إزاي؟</legend>
-<div class="toggle" id="mode"><button type="button" data-mode="team" aria-pressed="true">فريق</button><button type="button" data-mode="solo" aria-pressed="false">فردي</button></div>
-</fieldset>
-<div class="row" id="teamBox">
-<label class="f" style="flex:1 1 320px">اسم الفريق<input id="teamName" name="team" required></label>
-<div><p style="font-weight:700;margin-bottom:4px">عدد الأعضاء</p><div class="count toggle" id="count">
-<button type="button" data-n="2" aria-pressed="false">2</button><button type="button" data-n="3" aria-pressed="true">3</button><button type="button" data-n="4" aria-pressed="false">4</button><button type="button" data-n="5" aria-pressed="false">5</button>
-</div></div>
-</div>
-<div class="btns"><button class="btn" type="submit">التالي</button></div>
-</form>
-<form class="card" id="s2" hidden novalidate>
-<h2 id="leadTitle">بيانات قائد الفريق</h2>
-<div class="grid">
-<label class="f">الاسم بالكامل<input name="name" required autocomplete="name"></label>
-<label class="f">رقم الموبايل<input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+ ]{10,15}"></label>
-<label class="f">الإيميل<input name="email" type="email" required autocomplete="email"></label>
-<label class="f">الجامعة والكلية<input name="college" required></label>
-<label class="f">الحالة<select name="status" required><option value="">اختار</option><option>طالب</option><option>خريج</option><option>مصمم / بشتغل في المجال</option></select></label>
-</div>
-<div id="membersBox"><h2 style="margin-bottom:10px">باقي أعضاء الفريق</h2><div class="members" id="members"></div></div>
-<div class="btns"><button class="btn" type="submit">التالي</button><button class="btn ghost" type="button" data-back="1">رجوع</button></div>
-</form>
-<form class="card" id="s3" hidden novalidate>
-<fieldset><legend>اختار المحور</legend>
-<div class="picks">
-<label><input type="radio" name="track" value="أثاث الحياة العصرية" required>أثاث الحياة العصرية</label>
-<label><input type="radio" name="track" value="تراث دمياط بروح جديدة">تراث دمياط بروح جديدة</label>
-<label><input type="radio" name="track" value="أثاث مستدام">أثاث مستدام</label>
-<label><input type="radio" name="track" value="أثاث وظيفي مبتكر">أثاث وظيفي مبتكر</label>
-</div></fieldset>
-<label class="f">فكرتك المبدئية (اختياري)<textarea name="idea" rows="3"></textarea></label>
-<label class="agree"><input type="checkbox" required>أقدر أحضر يومي الهاكاثون 22 و23 يناير 2027 في كريتيفا رأس البر</label>
-<div class="btns"><button class="btn" type="submit" id="sendBtn">إرسال التسجيل</button><button class="btn ghost" type="button" data-back="2">رجوع</button></div>
-</form>
-<div class="done" id="done" hidden role="status">
-<h2>تم استلام تسجيلك</h2>
-<p class="lead">هنتواصل معاك على الموبايل والإيميل بتفاصيل يوم الهاكاثون. نشوفك 22 يناير في كريتيفا رأس البر.</p>
-<div class="btns"><a class="btn" href="index.html">الرجوع للرئيسية</a><button class="btn ghost" type="button" id="again">تسجيل جديد</button></div>
-</div>
-<p class="note" id="err" hidden role="alert">حصلت مشكلة في الإرسال. اتأكد من النت وجرّب تاني.</p>
-</div>
-</main>
-<footer class="foot"><div class="wrap">
-<p>معهد تكنولوجيا المعلومات (ITI) بمركز إبداع مصر الرقمية (كريتيفا) بمحافظة دمياط</p>
-<p dir="ltr"><b>People Develop Countries... We Develop People</b></p>
-</div></footer>
-<script>
-// ضعي هنا لينك الـ Web App اللي بينتهي بـ /exec من Google Apps Script
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="مسابقة دمياط لتصميم الأثاث من ITI دمياط: تصميم مبتكر قابل للدراسة والتصنيع."><title>التسجيل | مسابقة دمياط لتصميم الأثاث</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><header class="top"><div class="wrap"><a href="index.html" aria-label="الرئيسية"><img src="assets/iti-logo.png" alt="معهد تكنولوجيا المعلومات ITI"></a><nav class="nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a href="tracks.html">المحاور</a><a href="details.html">تفاصيل المسابقة</a><a href="criteria.html">معايير التقييم</a><a href="prizes.html">المواعيد والجوائز</a><a class="cta" href="register.html">سجّل دلوقتي</a></nav></div></header><main><div class="wrap page reg"><div class="titlebar"><div><p class="eyebrow">خطوة البداية</p><h1>التسجيل في المسابقة</h1><p class="lead">المشاركة فردية، ويمكنك تسجيل تصميم واحد أو تصميمين في محورين مختلفين.</p></div></div><div class="form-steps" id="steps"><span class="active">1 · بيانات المشارك</span><span>2 · تفاصيل التصميم</span></div><form class="form-card" id="s1" novalidate><div class="form-grid"><label class="field">الاسم بالكامل<input name="name" required autocomplete="name"></label><label class="field">رقم الموبايل<input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+() -]{10,18}" placeholder="01xxxxxxxxx"></label><label class="field">البريد الإلكتروني<input name="email" type="email" required autocomplete="email"></label><label class="field">الجامعة والكلية أو جهة العمل<input name="college" required></label><label class="field">الحالة<select name="status" required><option value="">اختر</option><option>طالب</option><option>خريج</option><option>مصمم / أعمل في المجال</option></select></label><label class="field">الجنسية<select name="nationality" required><option value="">اختر</option><option>مصري</option></select></label></div><div class="btns"><button class="btn" type="submit">التالي</button></div></form><form class="form-card" id="s2" hidden novalidate><label class="field">عدد التصميمات التي ستشارك بها<select name="designCount" id="designCount" required><option value="1">تصميم واحد</option><option value="2">تصميمان في محورين مختلفين</option></select></label><div class="form-grid"><label class="field">محور التصميم الأول<select name="track" id="track1" required><option value="">اختر المحور</option><option>أثاث المعيشة الحديثة</option><option>تراث دمياط برؤية معاصرة</option><option>الاستدامة والابتكار في تصميم الأثاث</option></select></label><label class="field" id="track2wrap" hidden>محور التصميم الثاني<select name="track2" id="track2"><option value="">اختر محورًا مختلفًا</option><option>أثاث المعيشة الحديثة</option><option>تراث دمياط برؤية معاصرة</option><option>الاستدامة والابتكار في تصميم الأثاث</option></select></label></div><label class="field">رابط البورتفوليو أو نماذج أعمال سابقة (اختياري)<input name="portfolio" type="url" placeholder="https://"></label><div class="checks"><label class="check"><input type="checkbox" name="commitment" required><span>أقر بأن المشاركة فردية، وأنني سأقدم تصميمًا أصليًا، وبحد أقصى تصميمين في محورين مختلفين.</span></label><label class="check"><input type="checkbox" name="ip" required><span>أقر بأن التصميمات المقدمة من عملي، وأفهم أن حقوق ملكية التصميم تظل لي، وأن أي تصنيع أو استغلال تجاري يتطلب اتفاقًا مستقلًا.</span></label><label class="check"><input type="checkbox" name="privacy" required><span>أوافق على استخدام بياناتي للتواصل بشأن التسجيل وتنظيم المسابقة وفق سياسة الخصوصية التي تعلنها الجهة المنظمة.</span></label></div><p class="notice">إرسال هذا النموذج هو طلب تسجيل أولي. ستصل تفاصيل تأكيد التسجيل وآلية تسليم ملف التصميم من الجهة المنظمة. لا ترفع ملفات التصميم هنا؛ هذا النموذج مخصص لبيانات التسجيل فقط.</p><div class="btns"><button class="btn" type="submit" id="sendBtn">إرسال التسجيل</button><button class="btn ghost" type="button" id="back">رجوع</button></div></form><div class="status" id="done" hidden role="status"><h2>تم إرسال طلب التسجيل</h2><p>سيتم التواصل معك عبر بيانات الاتصال المسجلة لتأكيد الاستلام وإرسال الخطوات التالية. احتفظ ببياناتك وتابع بريدك الإلكتروني وهاتفك.</p><button class="btn ghost" type="button" id="again">تسجيل جديد</button></div><p class="error" id="err" hidden role="alert">تعذر إرسال الطلب. تحقق من الاتصال وحاول مرة أخرى، أو تواصل مع الجهة المنظمة.</p><p class="notice">فترة التسجيل المقترحة في الجدول الحالي: 23–29 ديسمبر 2026، في انتظار الاعتماد النهائي للمواعيد.</p></div></main><footer class="foot"><div class="wrap"><p>معهد تكنولوجيا المعلومات (ITI) · مركز إبداع مصر الرقمية (كريتيفا) · دمياط</p><p dir="ltr"><b>People Develop Countries... We Develop People</b></p></div></footer><script>
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzDe1yMuxF67dfggQA_ouApj6oWywtQdcj27sQTFiAaJlSUbDusu3lODV_HdiDaDn_p/exec';
-{
-const $=(id)=>document.getElementById(id);
-let mode='team',count=3,step=1;
-const forms=[$('s1'),$('s2'),$('s3')];
-function show(n){step=n;forms.forEach((f,i)=>{f.hidden=(i+1)!==n});$('done').hidden=true;$('steps').hidden=false;
-[...$('steps').children].forEach((li,i)=>{li.classList.toggle('on',i+1===n);li.classList.toggle('past',i+1<n)});
-const f=forms[n-1];const first=f.querySelector('input,select,button');if(first)first.focus({preventScroll:true})}
-function renderMembers(){const box=$('members');const old=[...box.querySelectorAll('input')].map(i=>i.value);box.textContent='';
-for(let k=2;k<=count;k++){const d=document.createElement('div');d.className='member';
-const b=document.createElement('i');b.textContent=k;
-const a=document.createElement('input');a.required=true;a.placeholder='الاسم';a.setAttribute('aria-label','اسم العضو '+k);a.value=old[(k-2)*2]||'';
-const c=document.createElement('input');c.required=true;c.placeholder='الكلية أو التخصص';c.setAttribute('aria-label','كلية أو تخصص العضو '+k);c.value=old[(k-2)*2+1]||'';
-d.append(b,a,c);box.append(d)}}
-function setMode(m){mode=m;[...$('mode').children].forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.mode===m)));
-const team=m==='team';$('teamBox').hidden=!team;$('teamName').required=team;$('membersBox').hidden=!team;
-$('members').querySelectorAll('input').forEach(i=>i.required=team);$('leadTitle').textContent=team?'بيانات قائد الفريق':'بياناتك'}
-$('mode').addEventListener('click',e=>{const t=e.target.closest('button');if(t)setMode(t.dataset.mode)});
-$('count').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;count=+t.dataset.n;
-[...$('count').children].forEach(x=>x.setAttribute('aria-pressed',String(x===t)));renderMembers();setMode(mode)});
-forms.forEach((f,i)=>f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;
-if(i<2){show(i+2)}else{send()}}));
-function val(f,n){const el=f.elements[n];return el?String(el.value||'').trim():''}
-function finish(){forms.forEach(x=>x.hidden=true);$('steps').hidden=true;$('done').hidden=false;$('done').querySelector('a').focus({preventScroll:true})}
-async function send(){
-const team=mode==='team';const m=[...$('members').querySelectorAll('.member')].map(r=>{const x=r.querySelectorAll('input');return x[0].value.trim()+' - '+x[1].value.trim()});
-const data={mode:team?'فريق':'فردي',team:team?$('teamName').value.trim():'',count:team?count:1,
-name:val(forms[1],'name'),phone:val(forms[1],'phone'),email:val(forms[1],'email'),college:val(forms[1],'college'),status:val(forms[1],'status'),
-members:team?m.join(' | '):'',track:(forms[2].querySelector('input[name=track]:checked')||{}).value||'',idea:val(forms[2],'idea')};
-$('err').hidden=true;
-if(!SCRIPT_URL){finish();return}
-const btn=$('sendBtn');btn.disabled=true;btn.textContent='جاري الإرسال...';
-try{await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});finish()}
-catch(e){$('err').hidden=false}
-finally{btn.disabled=false;btn.textContent='إرسال التسجيل'}}
-document.querySelectorAll('[data-back]').forEach(b=>b.addEventListener('click',()=>show(+b.dataset.back)));
-$('again').addEventListener('click',()=>{forms.forEach(f=>f.reset());count=3;[...$('count').children].forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.n==='3')));renderMembers();setMode('team');show(1)});
-renderMembers();setMode('team');
-}
-</script>
-</body>
-</html>
+(()=>{
+ const $=id=>document.getElementById(id), s1=$('s1'), s2=$('s2');
+ const track1=$('track1'), track2=$('track2'), count=$('designCount');
+ function showSecond(){s1.hidden=true;s2.hidden=false;$('steps').children[0].classList.remove('active');$('steps').children[1].classList.add('active');track1.focus()}
+ function showFirst(){s1.hidden=false;s2.hidden=true;$('steps').children[0].classList.add('active');$('steps').children[1].classList.remove('active')}
+ function updateCount(){const two=count.value==='2';$('track2wrap').hidden=!two;track2.required=two;if(!two)track2.value=''}
+ count.addEventListener('change',updateCount);updateCount();
+ s1.addEventListener('submit',e=>{e.preventDefault();if(s1.reportValidity())showSecond()});
+ $('back').addEventListener('click',showFirst);
+ s2.addEventListener('submit',async e=>{
+  e.preventDefault();if(!s2.reportValidity())return;
+  if(count.value==='2' && track1.value===track2.value){track2.setCustomValidity('يجب اختيار محور مختلف لكل تصميم.');track2.reportValidity();track2.setCustomValidity('');return}
+  const fd1=new FormData(s1),fd2=new FormData(s2);
+  const data={mode:'فردي',team:'',count:Number(count.value),name:fd1.get('name'),phone:fd1.get('phone'),email:fd1.get('email'),college:fd1.get('college'),status:fd1.get('status'),nationality:fd1.get('nationality'),members:'',track:count.value==='2'?track1.value+' | '+track2.value:track1.value,track2:track2.value,idea:fd2.get('portfolio')||'',publicationConsent:'غير مطلوب ضمن التسجيل'};
+  $('err').hidden=true;const btn=$('sendBtn');btn.disabled=true;btn.textContent='جاري الإرسال...';
+  try{
+   if(!SCRIPT_URL)throw new Error('Missing endpoint');
+   await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});
+   s1.hidden=true;s2.hidden=true;$('steps').hidden=true;$('done').hidden=false;
+  }catch(err){$('err').hidden=false}
+  finally{btn.disabled=false;btn.textContent='إرسال التسجيل'}
+ });
+ $('again').addEventListener('click',()=>{s1.reset();s2.reset();$('done').hidden=true;$('steps').hidden=false;showFirst();updateCount()});
+})();
+</script></body></html>
