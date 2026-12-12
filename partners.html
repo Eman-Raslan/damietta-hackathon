@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="شركاء ورعاة مسابقة دمياط لتصميم الأثاث.">
+<title>شركاؤنا | مسابقة دمياط لتصميم الأثاث</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+    /* تنسيقات خاصة بصفحة الشركاء */
+    .partner-card {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 30px;
+        text-align: center;
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        transition: transform 0.2s;
+    }
+    .partner-card:hover {
+        transform: translateY(-5px);
+    }
+    .partner-logo-placeholder {
+        width: 100%;
+        max-width: 250px;
+        height: 120px;
+        background: var(--sand);
+        border: 2px dashed #C4161C;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        color: var(--red);
+        font-weight: 800;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+    .partner-role {
+        display: inline-block;
+        background: var(--red);
+        color: white;
+        padding: 5px 15px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 800;
+        margin-bottom: 10px;
+    }
+    .partner-card p {
+        font-size: 15px;
+        color: var(--muted);
+        line-height: 1.8;
+        margin: 0;
+    }
+</style>
+</head>
+<body>
+<header class="top">
+    <div class="wrap">
+        <a href="index.html" aria-label="الرئيسية"><img src="assets/iti-logo.png" alt="معهد تكنولوجيا المعلومات ITI"></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav"><span aria-hidden="true">☰</span> القائمة</button>
+        <nav class="nav" id="siteNav" aria-label="التنقل الرئيسي">
+            <a href="index.html">الرئيسية</a>
+            <a href="concept.html">فكرة المسابقة</a>
+            <a href="tracks.html">المحاور</a>
+            <a href="details.html">تفاصيل المسابقة</a>
+            <a href="criteria.html">معايير التقييم</a>
+            <a href="partners.html" aria-current="page">شركاؤنا</a>
+            <a href="prizes.html">المواعيد والجوائز</a>
+            <a class="cta" href="register.html">سجّل دلوقتي</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="wrap page">
+        <div class="titlebar">
+            <div>
+                <p class="eyebrow">شركاء النجاح</p>
+                <h1>شركاؤنا ورعاتنا</h1>
+                <p class="lead">نجاح مسابقة دمياط لتصميم الأثاث يعتمد على تضافر جهود المؤسسات الصناعية والتجارية. معاً، نصنع جسراً حقيقياً بين إبداع المصممين وواقع الصناعة.</p>
+            </div>
+            <span class="tag">دعم واستدامة</span>
+        </div>
+
+        <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+            
+            <!-- الشريك الاستراتيجي: الغرفة التجارية -->
+            <article class="partner-card">
+                <!-- ضعي مسار صورة اللوجو هنا -->
+                <div class="partner-logo-placeholder">
+                    [ شعار الغرفة التجارية ]
+                </div>
+                <span class="partner-role">شريك استراتيجي</span>
+                <h2>الغرفة التجارية بدمياط</h2>
+                <p>
+                    بصفتها الممثل الرسمي لقطاع الصناعة والتجارة بالمحافظة، تلعب الغرفة التجارية بدمياط دوراً محورياً في <strong>ربط الفائزين وأصحاب التصميمات المتميزة بالمصانع والورش الكبرى</strong>. تتولى الغرفة تيسير مرحلة "التطوير الصناعي"، ومساعدة التصميمات الفائزة على التحول إلى منتجات ملموسة من خلال تسهيل اتفاقيات التصنيع والشراكات التجارية.
+                </p>
+            </article>
+
+            <!-- الراعي المالي: SIMPLEX -->
+            <article class="partner-card">
+                <!-- ضعي مسار صورة اللوجو هنا -->
+                <div class="partner-logo-placeholder" style="border-color: #000; color: #000;">
+                    [ شعار SIMPLEX ]
+                </div>
+                <span class="partner-role" style="background: #E8BD48; color: #000;">الراعي المالي</span>
+                <h2>SIMPLEX</h2>
+                <p>
+                    نعتز بشركة <strong>SIMPLEX</strong> كراعٍ مالي رسمي للمسابقة. إيماناً منها بدعم المواهب الشابة والابتكار في قطاع الأثاث المصري، تتكفل SIMPLEX بتقديم <strong>إجمالي الجوائز المالية (30,000 جنيه)</strong> للمراكز الثلاثة الأولى. هذه الرعاية تعكس التزام الشركة بدعم الاقتصاد الإبداعي وتمكين الجيل القادم من المصممين.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="callout" style="margin-top: 20px;">
+            <strong>الرؤية المستقبلية للشراكة (From Design to Market)</strong>
+            <p>هذه الشراكة لا تتوقف عند تقديم الجوائز فقط. بل تمتد لخلق منظومة متكاملة، حيث تفتح الغرفة التجارية أبواب المصانع، ويدعم الراعي المالي استدامة المسابقة، لضمان خروج تصميمات حقيقية إلى النور، وتحقيق قيمة مضافة لصناعة الأثاث في دمياط.</p>
+        </div>
+
+        <div class="duo" style="margin-top: 15px;">
+            <section class="panel sand">
+                <h2>كن شريكاً معنا</h2>
+                <p>ندعو كافة مصانع الأثاث وشركات القطاع الخاص والمؤسسات التنموية للانضمام إلينا كشركاء في نجاح هذه المبادرة. هناك فرص متعددة للرعاية، ودعم المواهب، والمشاركة في لجان التحكيم الصناعي.</p>
+                <div class="btns" style="margin-top: 15px;">
+                    <a href="#" class="btn" style="background: var(--ink); border-color: var(--ink);">للتواصل وتفاصيل الرعاية</a>
+                </div>
+            </section>
+            <section class="panel dark">
+                <h2>لماذا ترعى هذه المسابقة؟</h2>
+                <ul>
+                    <li>الوصول إلى أفكار تصميمية مبتكرة جاهزة للدراسة والتصنيع.</li>
+                    <li>اكتشاف مواهب شابة في مجال تصميم الأثاث قبل دخولها السوق.</li>
+                    <li>تعزيز المسؤولية المجتمعية للشركة (CSR) ودعم الصناعة الوطنية.</li>
+                    <li>بناء علاقات قوية مع معهد تكنولوجيا المعلومات ومركز إبداع مصر الرقمية.</li>
+                </ul>
+            </section>
+        </div>
+
+    </div>
+</main>
+
+<footer class="foot">
+    <div class="wrap">
+        <p>معهد تكنولوجيا المعلومات (ITI) · مركز إبداع مصر الرقمية (كريتيفا) · دمياط</p>
+        <p dir="ltr"><b>People Develop Countries... We Develop People</b></p>
+    </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
